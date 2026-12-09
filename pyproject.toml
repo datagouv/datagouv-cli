@@ -23,12 +23,12 @@ datagouv = "datagouv_cli.cli:app"
 dev = [
     "pre-commit>=4.0.0",
     "pyinstaller>=6.0.0",
-    "pytest>=8.0.0,<9",
+    "pytest>=9.0.3,<10",
     "ruff>=0.11.2",
 ]
 
 [build-system]
-requires = ["setuptools>=68", "wheel", "setuptools_scm"]
+requires = ["setuptools>=84.1.0", "wheel", "setuptools_scm"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
