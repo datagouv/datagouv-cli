@@ -142,7 +142,7 @@ For programmatic access to the data.gouv.fr API, see [`datagouv_client`](https:/
 
 ## 🛠️ Development
 
-This project uses Python >=3.10,<3.15 and [uv](https://docs.astral.sh/uv/) to manage dependencies.
+This project uses Python >=3.11,<3.15 and [uv](https://docs.astral.sh/uv/) to manage dependencies.
 
 ```bash
 uv sync --dev
