@@ -4,15 +4,15 @@ class Datagouv < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/datagouv/datagouv-cli/releases/download/v0.4.2/datagouv-macos-arm64.tar.gz"
-      sha256 "36984a5c098f35edc904efc0a08464248d7ef0621065c087c4f9da3c95236cfa"
+      url "https://github.com/datagouv/datagouv-cli/releases/download/v0.4.3/datagouv-macos-arm64.tar.gz"
+      sha256 "c678371a28ac0c607c8adae0966d00e0b3c2bf7979f5d263e6a16114ad82a1c8"
     else
-      url "https://github.com/datagouv/datagouv-cli/releases/download/v0.4.2/datagouv-macos-amd64.tar.gz"
-      sha256 "22bd6a836cc64f71fe7683a86bdf9fca33a3776a13a3514c38baa40f78d1ba7a"
+      url "https://github.com/datagouv/datagouv-cli/releases/download/v0.4.3/datagouv-macos-amd64.tar.gz"
+      sha256 "30b81eccc3fd051da1c656aa739b40543d4a863639ca7d925ec31d9fc5697f8b"
     end
   end
 
-  version "0.4.2"
+  version "0.4.3"
   license "MIT"
 
   def install
