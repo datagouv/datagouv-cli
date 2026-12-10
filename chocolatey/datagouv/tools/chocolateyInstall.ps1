@@ -1,7 +1,7 @@
 $ErrorActionPreference = 'Stop'
 
-$url = 'https://github.com/datagouv/datagouv-cli/releases/download/v0.4.3/datagouv-windows-amd64.zip'
-$checksum = 'f527c915ac200ec7f45e89bbae065124921bbb51dd8ac0783147b2a4ed4757b6'
+$url = 'https://github.com/datagouv/datagouv-cli/releases/download/v0.4.4/datagouv-windows-amd64.zip'
+$checksum = '88427f547d1e43160b98c275812fecf95d586718571ea6fdd83cf5e59df34176'
 $checksumType = 'sha256'
 
 $toolsDir = Split-Path -Parent $MyInvocation.MyCommand.Definition
